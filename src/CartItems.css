@@ -1,0 +1,56 @@
+.item{
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.cart{
+    list-style: none;
+    padding: 0;
+
+}
+
+.remove-btn{
+    margin-left: 10px;
+    color: pink;
+    background-color: white;
+    border: 1px solid pink;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+h3{
+    color: pink;
+}
+
+.less-btn{
+    margin-left: 10px;
+    color: pink;
+    background-color: white;
+    border: 1px solid pink;
+    padding: 4px 8px;
+    cursor: pointer;
+
+}
+
+.add-btn{
+    margin-left: 10px;
+    color: pink;
+    background-color: white;
+    border: 1px solid pink;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.btn-group{
+    display: flex;
+    gap: 5px;
+}
+
+.price-info{
+     display: flex;                 /* name and input side by side */
+  align-items: center;
+  gap: 5px;
+}
